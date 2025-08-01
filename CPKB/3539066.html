@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cal Poly ITS Knowledge Base : Set up Multi-Factor Authentication (Duo)</title>
+        <link rel="stylesheet" href="styles/site.css" type="text/css" />
+        <META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    </head>
+
+    <body class="theme-default aui-theme-default">
+        <div id="page">
+            <div id="main" class="aui-page-panel">
+                <div id="main-header">
+                    <div id="breadcrumb-section">
+                        <ol id="breadcrumbs">
+                            <li class="first">
+                                <span><a href="index.html">Cal Poly ITS Knowledge Base</a></span>
+                            </li>
+                                                    <li>
+                                <span><a href="Cal-Poly-ITS-Knowledge-Base_2425536.html">Cal Poly ITS Knowledge Base</a></span>
+                            </li>
+                                                    <li>
+                                <span><a href="1770192900.html">Accounts &amp; Identity</a></span>
+                            </li>
+                                                    <li>
+                                <span><a href="2425367.html">Multi-Factor Authentication (Duo)</a></span>
+                            </li>
+                                                </ol>
+                    </div>
+                    <h1 id="title-heading" class="pagetitle">
+                                                <span id="title-text">
+                            Cal Poly ITS Knowledge Base : Set up Multi-Factor Authentication (Duo)
+                        </span>
+                    </h1>
+                </div>
+
+                <div id="content" class="view">
+                    <div class="page-metadata">
+                        
+        
+    
+        
+    
+        
+        
+            Created by <span class='author'> Nicole McCleaf</span>, last modified by <span class='editor'> Frank Gonzales</span> on Apr 29, 2024
+                        </div>
+                    <div id="main-content" class="wiki-content group">
+                    <a href="2425367.html" data-linked-resource-id="2425367" data-linked-resource-version="94" data-linked-resource-type="page"><span class="confluence-embedded-file-wrapper image-right-wrap-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-wrap-right" alt="DUO Logo Icon" width="102" loading="lazy" src="attachments/3539066/1952251906.png?width=102" data-image-src="attachments/3539066/1952251906.png" data-height="428" data-width="428" data-unresolved-comment-count="0" data-linked-resource-id="1952251906" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="Duo.png" data-base-url="https://calpoly.atlassian.net/wiki" data-linked-resource-content-type="image/png" data-linked-resource-container-id="3539066" data-linked-resource-container-version="155" data-media-id="b2eb31b0-86f9-4be4-8224-68c9b5f67c7a" data-media-type="file"></span></a><p>Students, staff, and faculty are required to use <a href="2425367.html" data-linked-resource-id="2425367" data-linked-resource-version="94" data-linked-resource-type="page">Duo MFA</a> to access the <a href="My-Cal-Poly-Portal_2425359.html" data-linked-resource-id="2425359" data-linked-resource-version="38" data-linked-resource-type="page">My Cal Poly Portal</a>, <a href="https://calpoly.atlassian.net/wiki/spaces/CPKB/pages/37126145/Learning+Management+System+Canvas+-+QuickStart" rel="nofollow">Canvas</a>, <a href="2425110.html" data-linked-resource-id="2425110" data-linked-resource-version="37" data-linked-resource-type="page">email and calendar</a>, and all other web-based services that require a secure log-in. </p><p /><div class="confluence-information-macro confluence-information-macro-information"><span class="aui-icon aui-icon-small aui-iconfont-info confluence-information-macro-icon"></span><div class="confluence-information-macro-body"><p><strong>NOTE:</strong> After enrolling your primary device (Step 1), <strong>adding a secondary device (Step 2) is highly recommended</strong> and ensures you have a backup way to authenticate if your primary device is unavailable.</p></div></div><h3 id="SetupMulti-FactorAuthentication(Duo)-Step1-AddaPrimaryDevice(FirstTimesetup)">Step 1 - Add a Primary Device (First Time setup)</h3><div id="expander-1973694666" class="expand-container"><div id="expander-control-1973694666" class="expand-control"><span class="expand-control-icon"><img style="vertical-align:middle;" class="expand-control-image" src="images/icons/grey_arrow_down.png"></span><span class="expand-control-text">click to view how to add your primary device...</span></div><div id="expander-content-1973694666" class="expand-content"><ol start="1"><li><p>When you first attempt to access the My Cal Poly Portal or a Cal Poly application (<em>that is MFA/Duo-enabled</em>), you will see a Welcome to Duo Security prompt. Click <strong>Next</strong>. <br/><em>If you do not see the Welcome to Duo Security prompt, visit </em><a href="Manage-a-Duo-Device_3637371.html" data-linked-resource-id="3637371" data-linked-resource-version="40" data-linked-resource-type="page"><em>Manage Duo Device</em></a><em> to learn how to add a device, or contact the </em><a href="Service-Desk_909246477.html" data-linked-resource-id="909246477" data-linked-resource-version="93" data-linked-resource-type="page"><em>Service Desk</em></a><em> for assistance. </em></p><span class="confluence-embedded-file-wrapper image-center-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-center" alt="Welcome to DUO Security. Next button outlined in red " width="280" loading="lazy" src="attachments/3539066/2086535288.png?width=280" data-image-src="attachments/3539066/2086535288.png" data-height="474" data-width="378" data-unresolved-comment-count="0" data-linked-resource-id="2086535288" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="Welcome-to-DUO.png" data-base-url="https://calpoly.atlassian.net/wiki" data-linked-resource-content-type="image/png" data-linked-resource-container-id="3539066" data-linked-resource-container-version="155" data-media-id="3fb669b3-6639-4805-a503-5224fc2e5028" data-media-type="file"></span><p /><p><em>Subsequent screens will present information about the importance of MFA. Click through those until  the <strong>Select an option</strong> prompt appears…</em></p><span class="confluence-embedded-file-wrapper image-center-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-center" alt="Duo-UniversalPrompt-AuthSelect.jpg" width="330" loading="lazy" src="attachments/3539066/2086535294.jpg?width=330" data-image-src="attachments/3539066/2086535294.jpg" data-height="1746" data-width="1063" data-unresolved-comment-count="0" data-linked-resource-id="2086535294" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="Duo-UniversalPrompt-AuthSelect.jpg" data-base-url="https://calpoly.atlassian.net/wiki" data-linked-resource-content-type="image/jpeg" data-linked-resource-container-id="3539066" data-linked-resource-container-version="155" data-media-id="3014270d-3f37-4305-b3a2-2d1bb7dd560e" data-media-type="file"></span><p>Choose your preferred device type below to view setup instructions: </p><ul><li><p><a href="Authenticate-with-Touch-ID-on-Mac_1182957880.html" data-linked-resource-id="1182957880" data-linked-resource-version="38" data-linked-resource-type="page"><strong>Touch ID on Mac:</strong></a> Use the fingerprint sensor on Apple MacBooks, Magic Keyboards, or iPhone.</p></li><li><p><a href="https://calpoly.atlassian.net/wiki/spaces/CPKB/pages/1199309126/Authenticate+with+Duo+Mobile+Push" rel="nofollow"><strong>Duo Mobile (PUSH)</strong></a>: Approve Duo Push verification requests on iOS or Android devices, or generate a one-time passcode from the Duo Mobile app.</p></li><li><p><a href="Authenticate-with-a-Security-Key_1182957900.html" data-linked-resource-id="1182957900" data-linked-resource-version="47" data-linked-resource-type="page"><strong>Security key</strong></a>: Tap a WebAuthn/FIDO2 security key. <a class="external-link" href="https://guide.duo.com/universal-enrollment#webauthn-supported-browsers" rel="nofollow"><u>Requires Chrome, Safari, Firefox, or Edge</u></a>.</p></li><li><p><a href="Authenticate-with-Phone-Call-or-Duo-Mobile-Passcode_1199309184.html" data-linked-resource-id="1199309184" data-linked-resource-version="20" data-linked-resource-type="page"><strong>Phone Call or Duo Mobile Passcode</strong></a>: Receive a phone call or a one-time passcode.</p></li><li><p><a href="Authenticate-with-a-Token_740556806.html" data-linked-resource-id="740556806" data-linked-resource-version="58" data-linked-resource-type="page"><strong>Token</strong></a>: Using a hardware token.</p></li></ul></li></ol></div></div><h3 id="SetupMulti-FactorAuthentication(Duo)-Step2-AddaSecondaryDevice">Step 2 - <a href="Add-a-New-Mobile-Phone-to-My-Duo-Account_3571853.html" data-linked-resource-id="3571853" data-linked-resource-version="29" data-linked-resource-type="page"><u>Add a Secondary Device</u></a></h3><hr/><p /><hr/><h2 id="SetupMulti-FactorAuthentication(Duo)-RelatedArticles">Related Articles</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    <ul class="content-by-label">
+        <li>
+        <div>
+                <span class="icon aui-icon content-type-page" title="Page">Page:</span>        </div>
+
+        <div class="details">
+                                    <a data-linked-resource-id="3440861" data-linked-resource-type="page" data-linked-resource-version="7" href="/wiki/spaces/CPKB/pages/3440861/Download+the+Duo+Mobile+App">Download the Duo Mobile App</a>
+                        
+                        
+                    </div>
+    </li>
+        <li>
+        <div>
+                <span class="icon aui-icon content-type-page" title="Page">Page:</span>        </div>
+
+        <div class="details">
+                                    <a data-linked-resource-id="1783627777" data-linked-resource-type="page" data-linked-resource-version="25" href="/wiki/spaces/CPKB/pages/1783627777/Accessing+CSU+Chancellor%27s+Office+Applications+using+Global+Protect+VPN">Accessing CSU Chancellor&#39;s Office Applications using Global Protect VPN</a>
+                        
+                        
+                    </div>
+    </li>
+        <li>
+        <div>
+                <span class="icon aui-icon content-type-page" title="Page">Page:</span>        </div>
+
+        <div class="details">
+                                    <a data-linked-resource-id="893091876" data-linked-resource-type="page" data-linked-resource-version="11" href="/wiki/spaces/CPKB/pages/893091876/Can%27t+Access+Duo+on+My+iPhone+or+Mac">Can&#39;t Access Duo on My iPhone or Mac</a>
+                        
+                        
+                    </div>
+    </li>
+        <li>
+        <div>
+                <span class="icon aui-icon content-type-page" title="Page">Page:</span>        </div>
+
+        <div class="details">
+                                    <a data-linked-resource-id="740655242" data-linked-resource-type="page" data-linked-resource-version="23" href="/wiki/spaces/CPKB/pages/740655242/Lost%2C+Stolen%2C+or+Damaged+Token">Lost, Stolen, or Damaged Token</a>
+                        
+                        
+                    </div>
+    </li>
+        <li>
+        <div>
+                <span class="icon aui-icon content-type-page" title="Page">Page:</span>        </div>
+
+        <div class="details">
+                                    <a data-linked-resource-id="850657303" data-linked-resource-type="page" data-linked-resource-version="10" href="/wiki/spaces/CPKB/pages/850657303">Services Requiring  Multi-Factor Authentication (MFA)</a>
+                        
+                        
+                    </div>
+    </li>
+    </ul>
+                    </div>
+
+                                        <div class="pageSection group">
+                        <div class="pageSectionHeader">
+                            <h2 id="attachments" class="pageSectionTitle">Attachments:</h2>
+                        </div>
+
+                        <div class="greybox" align="left">
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4096004.png">final.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/210305277.png">3 - Start setup.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/210239655.png">4 - Type of Device.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/212107272.png">5 - Enter your phone number.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/210239665.png">6 - Type of phone.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4358145.png">7 - Install Duo Mobile for iOS.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/212107282.png">7 - Install Duo Mobile.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4063236.png">7C - Open Duo.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4390913.png">7D - Allow Notifications.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4423681.png">7E - Add account.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4259846.png">7F - Camera access.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4227078.png">8 - Activate Duo Mobile for iOS.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4390918.png">9 - Activated.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4522006.png">1 - Type of device.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4325382.png">2 - Enter your phone number.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4653060.png">3 - Landline added.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4358161.png">Added Another Device.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4259851.png">Authenticate.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/210239647.png">1-portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4227073.png">3 - Start setup.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4259841.png">4 - Type of Device.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4292609.png">5 - Enter your phone number.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4325377.png">6 - Type of phone.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/4358150.png">7 - Install Duo Mobile.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/210337833.png">9 - Install Duo Mobile for iOS.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/210239678.png">12 - Activate Duo Mobile for iOS.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/210305287.png">13 - Activated.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/210337838.png">3 - Authenticate.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/890601796.png">4 - Add Another Device.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716715532.png">5 - Type of device.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/892993787.png">6 - Enter your phone number.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/893026554.png">7 - Landline added.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/212107357.png">7C - Open Duo.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/210305292.png">8 - Allow Notifications.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/212107365.png">10 - Add account.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/210337854.png">11 - Camera access.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716879361.png">1 - portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716912129.png">1-start-setup.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1700233240.png">2-device-type.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716944907.png">3-enter-your-number.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716715522.png">4-phone-type.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716617226.png">5-duo-mobile.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1043693747.png">6-add-account.PNG</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716715542.png">7-barcode.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716715552.png">8-green-checkmark.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716912139.png">9-select-duo-push.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716682765.png">10-enrollment-confirmation.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716682755.png">4 - Add Another Device.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716944917.png">6 - Enter your phone number.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716617236.png">7 - Landline added.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1043595496.png">6-add-account.PNG</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716846596.png">6-add-account.PNG</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1699446785.png">add-device.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716781061.png">add-device.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1699545092.png">add-account-qr-code.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716912149.png">add-account-qr-code.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716879371.png">verify-ownership.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1701249036.png">continue.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716944897.png">2-device-type.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716846606.png">continue.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1701085220.png">1-start-setup-portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1700986959.png">2-device-type-portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1701380140.png">3-enter-your-phone-portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1701445639.png">4-verify-ownership-portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1701380145.png">5-enter-code-portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1701085225.png">6-phone-type-portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1701380150.png">7-install-duo-mobile-portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1701380158.png">8-scan-qr-code-portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1701281820.png">9-scanned-qr-code-portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1701347348.png">9-scanned-qr-code-portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1701249087.png">10-when-I-log-in-portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716584471.png">9.5a-name-account.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716977665.png">9.5b-account-linked-practice-now.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1716944927.png">9.5c-allow-notifications.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/754876572.png">1 - portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/890601698.png">1-start-setup.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/892993693.png">2-device-type.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/893026439.png">3-enter-your-number.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/212107324.png">4 - Add Another Device.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/892993698.png">4-phone-type.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/210337848.png">5 - Type of device.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/892993703.png">5-duo-mobile.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/210272378.png">6 - Enter your phone number.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/890798386.png">6-add-account.PNG</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/212107332.png">7 - Landline added.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/893386928.png">7-barcode.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/893386933.png">8-green-checkmark.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/893026444.png">9-select-duo-push.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1701085262.png">9.5a-name-account.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1701380223.png">9.5b-account-linked-practice-now.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1701281852.png">9.5c-allow-notifications.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/893386938.png">10-enrollment-confirmation.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1699446795.png">add-account-qr-code.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1699348481.png">add-device.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1699708929.png">continue.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1699479557.png">verify-ownership.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1828945937.png">image-20221019-221718.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1828913162.png">image-20221019-221902.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1828290584.png">image-20221019-222017.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1828880403.png">image-20221019-222116.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830191105.png">image-20221021-211153.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830289409.png">image-20221021-211304.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830354945.png">image-20221021-211421.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830387713.png">image-20221021-212346.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830060036.png">image-20221021-212519.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830223877.png">image-20221021-212622.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830420483.png">image-20221021-213019.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830223883.png">image-20221021-213129.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830387725.png">image-20221021-213309.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830453249.png">image-20221021-213427.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830420491.png">image-20221021-213559.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830092813.png">image-20221021-213904.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1829928972.png">image-20221021-213953.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830453257.png">image-20221021-214104.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830158350.png">image-20221021-214244.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830387735.png">image-20221021-214248.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1830289419.png">image-20221021-214252.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1838481413.jpg">Add-a-Mobile-phone.jpg</a> (image/jpeg)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1838284812.jpg">Add-a-Mobile-phone.jpg</a> (image/jpeg)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1838710791.jpg">Enter-Mobile-phone-number.jpg</a> (image/jpeg)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1838579725.png">Select-Type-of-Phone.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1838579731.jpg">Select-Type-of-Phone.jpg</a> (image/jpeg)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1838055434.jpg">Install-Duo-Mobile.jpg</a> (image/jpeg)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1838481424.jpg">Activate-Dou-Mobile.jpg</a> (image/jpeg)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1838710815.jpg">Activate-Duo-Continue.jpg</a> (image/jpeg)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1838415880.jpg">Name-Account-Save.jpg</a> (image/jpeg)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1838055450.jpg">Automatically-send-push.jpg</a> (image/jpeg)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1839104003.jpg">Namer-Duo-Account.jpg</a> (image/jpeg)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1839235077.jpg">Duo-Practice-Now.jpg</a> (image/jpeg)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1839038475.jpg">Duo-Allow-Notifications.jpg</a> (image/jpeg)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1838907418.jpg">Duo-Adddevice-new.jpg</a> (image/jpeg)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1839005737.png">Duo-Add device-new2.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1839005745.png">Duo-Add-device-new3.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1839202339.png">Duo-what-type4.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1839923201.png">Duo-edit5.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/1952251906.png">Duo.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/2086535288.png">Welcome-to-DUO.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/3539066/2086535294.jpg">Duo-UniversalPrompt-AuthSelect.jpg</a> (image/jpeg)
+                                <br/>
+                                                    </div>
+                    </div>
+                    
+                                                      
+                </div>             </div> 
+            <div id="footer" role="contentinfo">
+                <section class="footer-body">
+                    <p>Document generated by Confluence on May 06, 2024 12:19</p>
+                    <div id="footer-logo"><a href="http://www.atlassian.com/">Atlassian</a></div>
+                </section>
+            </div>
+        </div>     </body>
+</html>

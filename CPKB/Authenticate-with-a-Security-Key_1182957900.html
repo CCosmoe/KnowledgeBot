@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cal Poly ITS Knowledge Base : Authenticate with a Security Key</title>
+        <link rel="stylesheet" href="styles/site.css" type="text/css" />
+        <META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    </head>
+
+    <body class="theme-default aui-theme-default">
+        <div id="page">
+            <div id="main" class="aui-page-panel">
+                <div id="main-header">
+                    <div id="breadcrumb-section">
+                        <ol id="breadcrumbs">
+                            <li class="first">
+                                <span><a href="index.html">Cal Poly ITS Knowledge Base</a></span>
+                            </li>
+                                                    <li>
+                                <span><a href="Cal-Poly-ITS-Knowledge-Base_2425536.html">Cal Poly ITS Knowledge Base</a></span>
+                            </li>
+                                                    <li>
+                                <span><a href="1770192900.html">Accounts &amp; Identity</a></span>
+                            </li>
+                                                    <li>
+                                <span><a href="2425367.html">Multi-Factor Authentication (Duo)</a></span>
+                            </li>
+                                                    <li>
+                                <span><a href="Authenticate-with-Duo_3178597.html">Authenticate with Duo</a></span>
+                            </li>
+                                                </ol>
+                    </div>
+                    <h1 id="title-heading" class="pagetitle">
+                                                <span id="title-text">
+                            Cal Poly ITS Knowledge Base : Authenticate with a Security Key
+                        </span>
+                    </h1>
+                </div>
+
+                <div id="content" class="view">
+                    <div class="page-metadata">
+                        
+        
+    
+        
+    
+        
+        
+            Created by <span class='author'> Nicole McCleaf</span>, last modified by <span class='editor'> Frank Gonzales</span> on Apr 30, 2024
+                        </div>
+                    <div id="main-content" class="wiki-content group">
+                    <p>A security key plugs into your USB port and when tapped or pressed it sends a signed response back to Duo to verify your login. </p><div class="confluence-information-macro confluence-information-macro-information"><span class="aui-icon aui-icon-small aui-iconfont-info confluence-information-macro-icon"></span><div class="confluence-information-macro-body"><p>To use a security key with Duo, make sure you have the following:</p><ul><li><p>A supported browser. (see <a class="external-link" href="https://guide.duo.com/universal-prompt#webauthn-supported-browsers" rel="nofollow">table on Duo guide</a> to check)</p></li><li><p>An available USB port on you device.</p></li></ul></div></div><h2 id="AuthenticatewithaSecurityKey-GetaSecurityKey">Get a Security Key</h2><p>Purchase a security key, like <a class="external-link" href="https://www.yubico.com/why-yubico/for-individuals/" rel="nofollow">Yubico’s YubiKey</a>, or any OATH HOTP-compatible tokens. </p><h3 id="AuthenticatewithaSecurityKey-FirstTimeSetUp-FromCalPolyPortal">First Time Set Up - From Cal Poly Portal</h3><div id="expander-370895696" class="expand-container"><div id="expander-control-370895696" class="expand-control"><span class="expand-control-icon"><img style="vertical-align:middle;" class="expand-control-image" src="images/icons/grey_arrow_down.png"></span><span class="expand-control-text">Click to see first time set up instructions</span></div><div id="expander-content-370895696" class="expand-content"><p>Enroll your security key. </p><ol start="1"><li><p>Log in to the <a class="external-link" href="https://myportal.calpoly.edu/" rel="nofollow">My Cal Poly</a> portal.</p></li><li><p>Go to the <a class="external-link" href="https://myportal.calpoly.edu/f/u14l1s6/normal/render.uP" rel="nofollow">Personal Info</a> tab &gt; <strong>Personal Info </strong>portlet &gt; <strong>Authorized Devices</strong> &gt; <strong>Multi-factor Authentication</strong> &gt;<strong> Edit</strong>.</p><span class="confluence-embedded-file-wrapper image-center-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-center" alt="My Cal Poly Portal, Personal info tab. Authorized devices, Edit button is highlighted" width="608" loading="lazy" src="attachments/1182957900/1830387763.png?width=608" data-image-src="attachments/1182957900/1830387763.png" data-height="518" data-width="700" data-unresolved-comment-count="0" data-linked-resource-id="1830387763" data-linked-resource-version="2" data-linked-resource-type="attachment" data-linked-resource-default-alias="image-20221021-225059.png" data-base-url="https://calpoly.atlassian.net/wiki" data-linked-resource-content-type="image/png" data-linked-resource-container-id="1182957900" data-linked-resource-container-version="47" data-media-id="48e087ec-346b-4988-9cae-a35d7b455edb" data-media-type="file"></span><p /></li><li><p>You will be prompted to authenticate with Duo with your current device. </p></li><li><p>Once authenticated, click <strong>Add a device</strong> </p><span class="confluence-embedded-file-wrapper image-center-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-center" alt="Add-a-Device.png" width="265" loading="lazy" src="attachments/1182957900/2161377291.png?width=265" data-image-src="attachments/1182957900/2161377291.png" data-height="300" data-width="311" data-unresolved-comment-count="0" data-linked-resource-id="2161377291" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="Add-a-Device.png" data-base-url="https://calpoly.atlassian.net/wiki" data-linked-resource-content-type="image/png" data-linked-resource-container-id="1182957900" data-linked-resource-container-version="47" data-media-id="bc01b0cd-e6db-43ac-82b3-6e179b8a45b3" data-media-type="file"></span><p> </p></li><li><p>Select the <strong>Security Key</strong> option and then click the <strong>Continue</strong> button. </p><span class="confluence-embedded-file-wrapper image-center-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-center" alt="Select-Security-Key.png" width="571" loading="lazy" src="attachments/1182957900/2161180689.png?width=571" data-image-src="attachments/1182957900/2161180689.png" data-height="626" data-width="619" data-unresolved-comment-count="0" data-linked-resource-id="2161180689" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="Select-Security-Key.png" data-base-url="https://calpoly.atlassian.net/wiki" data-linked-resource-content-type="image/png" data-linked-resource-container-id="1182957900" data-linked-resource-container-version="47" data-media-id="a5293d0c-bc66-47ac-aee2-1c7ac415a7ee" data-media-type="file"></span><p> <br/></p><span class="confluence-embedded-file-wrapper image-center-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-center" alt="Duo-Security-Key-Option.png" width="572" loading="lazy" src="attachments/1182957900/2160951330.png?width=572" data-image-src="attachments/1182957900/2160951330.png" data-height="614" data-width="700" data-unresolved-comment-count="0" data-linked-resource-id="2160951330" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="Duo-Security-Key-Option.png" data-base-url="https://calpoly.atlassian.net/wiki" data-linked-resource-content-type="image/png" data-linked-resource-container-id="1182957900" data-linked-resource-container-version="47" data-media-id="55d720c9-1964-4c5e-9dd5-ee0c3a38bd0b" data-media-type="file"></span><p> </p></li><li><p>Follow the on-screen prompt to complete the enrollment.<br/><em>Your security key is now added to your Duo account.</em></p></li></ol></div></div><h3 id="AuthenticatewithaSecurityKey-UseaSecurityKey">Use a Security Key</h3><div id="expander-1399600829" class="expand-container"><div id="expander-control-1399600829" class="expand-control"><span class="expand-control-icon"><img style="vertical-align:middle;" class="expand-control-image" src="images/icons/grey_arrow_down.png"></span><span class="expand-control-text">Click to learn how to use a Security Key</span></div><div id="expander-content-1399600829" class="expand-content"><ol start="1"><li><p>Log in to the <a class="external-link" href="https://myportal.calpoly.edu/" rel="nofollow">My Cal Poly</a> portal or Cal Poly MFA/Duo-enabled application.</p></li><li><p>Insert your <strong>security key</strong> if not already plugged in, and then <strong>tap or press your security key</strong> when prompted to log in to the application. <br/><em>Once your identity is verified, your Cal Poly account will be authenticated.</em></p></li></ol><div class="panel" style="background-color: #EAE6FF;border-color: #998DD9;border-width: 1px;"><div class="panelContent" style="background-color: #EAE6FF;">
+<p><strong>KEEP IN MIND</strong></p><ul><li><p><em>Some types of keys flash as a prompt for you to authenticate. </em></p></li><li><p><em>Your browser may also pop up a prompt instructing you to tap your security key.</em></p></li><li><p><em>You need to interact with the prompt to use a security key from Safari browser on macOS or any browser on iOS.</em></p></li></ul>
+</div></div></div></div><hr/><h2 id="AuthenticatewithaSecurityKey-RelatedArticles">Related Articles</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    <ul class="content-by-label">
+        <li>
+        <div>
+                <span class="icon aui-icon content-type-page" title="Page">Page:</span>        </div>
+
+        <div class="details">
+                                    <a data-linked-resource-id="3440861" data-linked-resource-type="page" data-linked-resource-version="7" href="/wiki/spaces/CPKB/pages/3440861/Download+the+Duo+Mobile+App">Download the Duo Mobile App</a>
+                        
+                        
+                    </div>
+    </li>
+        <li>
+        <div>
+                <span class="icon aui-icon content-type-page" title="Page">Page:</span>        </div>
+
+        <div class="details">
+                                    <a data-linked-resource-id="1783627777" data-linked-resource-type="page" data-linked-resource-version="25" href="/wiki/spaces/CPKB/pages/1783627777/Accessing+CSU+Chancellor%27s+Office+Applications+using+Global+Protect+VPN">Accessing CSU Chancellor&#39;s Office Applications using Global Protect VPN</a>
+                        
+                        
+                    </div>
+    </li>
+        <li>
+        <div>
+                <span class="icon aui-icon content-type-page" title="Page">Page:</span>        </div>
+
+        <div class="details">
+                                    <a data-linked-resource-id="893091876" data-linked-resource-type="page" data-linked-resource-version="11" href="/wiki/spaces/CPKB/pages/893091876/Can%27t+Access+Duo+on+My+iPhone+or+Mac">Can&#39;t Access Duo on My iPhone or Mac</a>
+                        
+                        
+                    </div>
+    </li>
+        <li>
+        <div>
+                <span class="icon aui-icon content-type-page" title="Page">Page:</span>        </div>
+
+        <div class="details">
+                                    <a data-linked-resource-id="740655242" data-linked-resource-type="page" data-linked-resource-version="23" href="/wiki/spaces/CPKB/pages/740655242/Lost%2C+Stolen%2C+or+Damaged+Token">Lost, Stolen, or Damaged Token</a>
+                        
+                        
+                    </div>
+    </li>
+        <li>
+        <div>
+                <span class="icon aui-icon content-type-page" title="Page">Page:</span>        </div>
+
+        <div class="details">
+                                    <a data-linked-resource-id="850657303" data-linked-resource-type="page" data-linked-resource-version="10" href="/wiki/spaces/CPKB/pages/850657303">Services Requiring  Multi-Factor Authentication (MFA)</a>
+                        
+                        
+                    </div>
+    </li>
+    </ul>
+                    </div>
+
+                                        <div class="pageSection group">
+                        <div class="pageSectionHeader">
+                            <h2 id="attachments" class="pageSectionTitle">Attachments:</h2>
+                        </div>
+
+                        <div class="greybox" align="left">
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1182957920.png">Enter-a-passcode.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1199210665.png">1-authenticate.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1199210651.png">1-authenticate.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1199210704.png">1-portal.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1199243449.png">3-add-device.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1199210716.png">3-add-device.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1199243474.png">4-device-type.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/2085617744.png">5-enroll-security-key.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1200816279.png">6-tap-security-key.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1199210761.png">7-use-security-key.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1199243499.png">8-allow-duo-site-access.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1199210778.png">9-security-key-saved.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1200816293.png">9-security-key-saved.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1199210788.png">1-Use-Security-Key.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/2085617711.png">image-20221021-225059.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/2085617722.png">image-20221021-225104.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/2085617733.png">image-20221021-225106.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/2085617756.png">image-20221021-225113.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/2085617767.png">image-20221021-225118.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/2085617779.png">image-20221021-225123.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/2085617791.png">image-20221021-225125.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1830387763.png">image-20221021-225059.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1830092866.png">image-20221021-225104.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1830387771.png">image-20221021-225106.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1199243485.png">5-enroll-security-key.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1830387777.png">image-20221021-225113.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1830158407.png">image-20221021-225118.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1829929013.png">image-20221021-225123.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/1829929019.png">image-20221021-225125.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/2160951330.png">Duo-Security-Key-Option.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/2161180689.png">Select-Security-Key.png</a> (image/png)
+                                <br/>
+                                                            <img src="images/icons/bullet_blue.gif" height="8" width="8" alt=""/>
+                                <a href="attachments/1182957900/2161377291.png">Add-a-Device.png</a> (image/png)
+                                <br/>
+                                                    </div>
+                    </div>
+                    
+                                                      
+                </div>             </div> 
+            <div id="footer" role="contentinfo">
+                <section class="footer-body">
+                    <p>Document generated by Confluence on May 06, 2024 12:18</p>
+                    <div id="footer-logo"><a href="http://www.atlassian.com/">Atlassian</a></div>
+                </section>
+            </div>
+        </div>     </body>
+</html>
